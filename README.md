@@ -259,7 +259,7 @@ d'expert.
 | 11.2 | [Partitionner : couper les données quand une base ne suffit plus, et pas avant](11-architecture-avancee/cours/11.2-partitionner.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.2-exercices.md) | [5/5](11-architecture-avancee/corrections/) |
 | 11.3 | [Changer sans arrêter : des migrations qui ne bloquent personne](11-architecture-avancee/cours/11.3-changer-sans-arreter.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.3-exercices.md) | [5/5](11-architecture-avancee/corrections/) |
 | 11.4 | [La reprise après sinistre : combien on peut perdre, combien de temps on peut attendre](11-architecture-avancee/cours/11.4-la-reprise-apres-sinistre.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.4-exercices.md) | [5/5](11-architecture-avancee/corrections/) |
-| 11.5 | [Les traitements de masse : parcourir des millions de lignes sans tout bloquer, et reprendre où l'on s'est arrêté](11-architecture-avancee/cours/11.5-les-traitements-de-masse.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.5-exercices.md) | ⚪ à venir |
+| 11.5 | [Les traitements de masse : parcourir des millions de lignes sans tout bloquer, et reprendre où l'on s'est arrêté](11-architecture-avancee/cours/11.5-les-traitements-de-masse.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.5-exercices.md) | [5/5](11-architecture-avancee/corrections/) |
 
 ## Organisation du dépôt
 
