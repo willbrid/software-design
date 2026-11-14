@@ -64,7 +64,7 @@ Les exercices sont gradués :
 | 8 | Messaging & event-driven | Découplage, cohérence éventuelle, sagas | ✅ **complet** |
 | 9 | Systèmes distribués | Scalabilité, résilience, observabilité, sécurité | ✅ **complet** |
 | 10 | SaaS | Multi-tenancy, RBAC, billing, quotas, audit, webhooks | ✅ **complet** |
-| 11 | Architecture avancée | System design guidé façon CTO | 🟡 en cours |
+| 11 | Architecture avancée | System design guidé façon CTO | ✅ **complet** |
 
 Transverse tout du long : tests, CI/CD, performance, ADR, migration d'architecture.
 
@@ -260,7 +260,7 @@ d'expert.
 | 11.3 | [Changer sans arrêter : des migrations qui ne bloquent personne](11-architecture-avancee/cours/11.3-changer-sans-arreter.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.3-exercices.md) | [5/5](11-architecture-avancee/corrections/) |
 | 11.4 | [La reprise après sinistre : combien on peut perdre, combien de temps on peut attendre](11-architecture-avancee/cours/11.4-la-reprise-apres-sinistre.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.4-exercices.md) | [5/5](11-architecture-avancee/corrections/) |
 | 11.5 | [Les traitements de masse : parcourir des millions de lignes sans tout bloquer, et reprendre où l'on s'est arrêté](11-architecture-avancee/cours/11.5-les-traitements-de-masse.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.5-exercices.md) | [5/5](11-architecture-avancee/corrections/) |
-| 11.6 | [L'étude de cas : défendre une architecture, et la garder vraie](11-architecture-avancee/cours/11.6-l-etude-de-cas.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.6-exercices.md) | ⚪ à venir |
+| 11.6 | [L'étude de cas : défendre une architecture, et la garder vraie](11-architecture-avancee/cours/11.6-l-etude-de-cas.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.6-exercices.md) | [5/5](11-architecture-avancee/corrections/) |
 
 ## Organisation du dépôt
 
