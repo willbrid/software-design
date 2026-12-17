@@ -125,6 +125,12 @@ diagrammes qui servent, écrits en texte dans le dépôt.
 | 4.5 | [Décrire une architecture : le modèle C4 et les ADR](04-analyse/cours/4.5-c4-adr.md) | ✅ | [5 exercices](04-analyse/exercices/4.5-exercices.md) | [5/5](04-analyse/corrections/) |
 | 4.6 | [Combien d'analyse ? Du script au système critique, et quand le DDD vaut son prix](04-analyse/cours/4.6-combien-d-analyse.md) | ✅ | [5 exercices](04-analyse/exercices/4.6-exercices.md) | [5/5](04-analyse/corrections/) |
 
+Chaque leçon du niveau commence par « L'essentiel », puis explique ses
+notions pas à pas avant les mesures. Pour mettre le niveau en pratique :
+**[Guide — Analyser un projet nouveau, étape par étape](04-analyse/cours/guide-analyser-un-projet-nouveau.md)**,
+les dix étapes de l'analyse déroulées sur un projet neuf (une mutuelle de
+santé), de la demande du client au dossier d'analyse.
+
 ## Niveau 5 — Données & backend
 
 Les règles trouvées au niveau 4 doivent tenir quand le système tourne :
@@ -180,6 +186,12 @@ peuvent un jour devenir des services. Chaque architecture y est mesurée
 | 7.4 | [Clean Architecture et les couches : ce qu'elles protègent, ce qu'elles coûtent](07-ddd-architectures/cours/7.4-le-cout-des-couches.md) | ✅ | [5 exercices](07-ddd-architectures/exercices/7.4-exercices.md) | [5/5](07-ddd-architectures/corrections/) |
 | 7.5 | [Le monolithe modulaire : des frontières tenues, dans un seul programme](07-ddd-architectures/cours/7.5-le-monolithe-modulaire.md) | ✅ | [5 exercices](07-ddd-architectures/exercices/7.5-exercices.md) | [5/5](07-ddd-architectures/corrections/) |
 | 7.6 | [Extraire un module en service : ce que coûte le réseau, et comment migrer sans sauter](07-ddd-architectures/cours/7.6-extraire-un-service.md) | ✅ | [5 exercices](07-ddd-architectures/exercices/7.6-exercices.md) | [5/5](07-ddd-architectures/corrections/) |
+
+Chaque leçon du niveau commence par « L'essentiel », puis explique ses
+notions pas à pas avant les mesures. Pour démarrer un projet :
+**[Guide — Démarrer un nouveau projet, du dossier d'analyse au premier code](07-ddd-architectures/cours/guide-demarrer-un-projet.md)**,
+qui reprend la mutuelle du guide du niveau 4 jusqu'à un monolithe
+modulaire testé de bout en bout.
 
 ## Niveau 8 — Messaging & event-driven
 
