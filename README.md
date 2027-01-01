@@ -287,6 +287,8 @@ standard seule.
 | 10.5 | [L'audit : savoir qui a fait quoi, et pouvoir le prouver](10-saas/cours/10.5-l-audit.md) | ✅ | [5 exercices](10-saas/exercices/10.5-exercices.md) | [5/5](10-saas/corrections/) |
 | 10.6 | [Les webhooks sortants : prévenir les systèmes des clients sans se laisser bloquer, tromper ou détourner par eux](10-saas/cours/10.6-les-webhooks-sortants.md) | ✅ | [5 exercices](10-saas/exercices/10.6-exercices.md) | [5/5](10-saas/corrections/) |
 
+📎 Guide du niveau : [Les données personnelles, dans la conception](10-saas/cours/guide-donnees-personnelles.md) (registre, durées, effacement, export, sauvegardes, départ d'un client).
+
 ## Niveau 11 — Architecture avancée
 
 Le dernier niveau change de point de vue : il ne s'agit plus de
