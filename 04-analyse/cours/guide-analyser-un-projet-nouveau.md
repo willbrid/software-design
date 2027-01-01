@@ -606,7 +606,13 @@ couverte à partir du 1er mai (R2).
 
 Regarde où sont les exemples : de chaque côté de la carence (30 avril, 1er
 mai), au bord du plafond (3 000 restants, puis 0), au changement d'année,
-sur l'arrondi. Ce sont les **bords** des règles R2 à R7.
+sur l'arrondi. Ce sont les **bords** des règles R2 à R5, et du « une seule
+fois » de R7.
+
+Trois choses **manquent**, et il faut l'écrire : la cotisation (R1), la
+suspension (R6) et le délai de 60 jours (R7) n'ont aucun critère dans ce
+premier lot. Le [guide des spécifications](guide-specifications-et-tracabilite.md)
+montre comment un petit programme trouve ce genre d'oubli.
 
 **C'est fini quand** chaque récit du premier lot a ses critères chiffrés,
 validés par le métier.
@@ -780,6 +786,10 @@ d'ensemble :
   — pourquoi la profondeur suit le risque (étape 1).
 
 ---
+
+📎 Pour aller plus loin dans ce niveau :
+[spécifications fonctionnelles et traçabilité](guide-specifications-et-tracabilite.md),
+et [analyser un système existant](guide-analyser-l-existant.md).
 
 ➡️ Suite : le [guide du niveau 7](../../07-ddd-architectures/cours/guide-demarrer-un-projet.md)
 prend ce dossier d'analyse et démarre le code.

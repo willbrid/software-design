@@ -145,6 +145,14 @@ notions pas à pas avant les mesures. Pour mettre le niveau en pratique :
 les dix étapes de l'analyse déroulées sur un projet neuf (une mutuelle de
 santé), de la demande du client au dossier d'analyse.
 
+Deux autres guides :
+**[Des règles de gestion aux tests](04-analyse/cours/guide-specifications-et-tracabilite.md)**
+(spécifications, tables de décision, faisabilité, priorités, traçabilité,
+analyse d'impact) et
+**[Analyser un système existant](04-analyse/cours/guide-analyser-l-existant.md)**
+(historique, dépendances, diagrammes de composants et de déploiement,
+risques, tests de caractérisation).
+
 ## Niveau 5 — Données & backend
 
 Les règles trouvées au niveau 4 doivent tenir quand le système tourne :
