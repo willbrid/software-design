@@ -98,6 +98,11 @@ Go n'a ni classes ni héritage. C'est un avantage pour ce niveau : on y apprend
 | 2.5 | [SOLID : ISP, DIP](02-oop-solid/cours/2.5-solid-isp-dip.md) | ✅ | [5 exercices](02-oop-solid/exercices/2.5-exercices.md) | [5/5](02-oop-solid/corrections/) |
 | 2.6 | [Les limites : quand ces principes coûtent plus qu'ils ne rapportent](02-oop-solid/cours/2.6-limites.md) | ✅ | [5 exercices](02-oop-solid/exercices/2.6-exercices.md) | [5/5](02-oop-solid/corrections/) |
 
+Chaque leçon commence par l'essentiel en deux minutes, puis explique ses
+notions pas à pas. Pour traduire la conception orientée objet en Go et lire
+un diagramme de classes :
+**[Guide — La POO en Go, et le diagramme de classes UML](02-oop-solid/cours/guide-poo-et-diagramme-de-classes.md)**.
+
 ## Niveau 3 — Design patterns
 
 Le problème d'abord, le pattern ensuite. Chaque leçon part d'une contrainte
