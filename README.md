@@ -243,6 +243,8 @@ besoin que de la bibliothèque standard.
 | 8.5 | [Les sagas : une action en plusieurs étapes, qui peut échouer au milieu](08-messaging-evenements/cours/8.5-les-sagas.md) | ✅ | [5 exercices](08-messaging-evenements/exercices/8.5-exercices.md) | [5/5](08-messaging-evenements/corrections/) |
 | 8.6 | [Faire évoluer les événements, et les rejouer](08-messaging-evenements/cours/8.6-faire-evoluer-les-evenements.md) | ✅ | [5 exercices](08-messaging-evenements/exercices/8.6-exercices.md) | [5/5](08-messaging-evenements/corrections/) |
 
+📎 Guide du niveau : [CQRS, et choisir (ou non) un courtier de messages](08-messaging-evenements/cours/guide-cqrs-et-choix-d-un-courtier.md) (modèle de lecture, file ou journal, une table comme file, RabbitMQ / Kafka / NATS).
+
 ## Niveau 9 — Systèmes distribués
 
 L'application tourne désormais sur plusieurs instances et plusieurs
