@@ -79,6 +79,11 @@ Transverse tout du long : tests, CI/CD, performance, ADR, migration d'architectu
 | 1.5 | [Erreurs et contrats](01-fondations/cours/1.5-erreurs-contrats.md) | ✅ | [5 exercices](01-fondations/exercices/1.5-exercices.md) | [5/5](01-fondations/corrections/) |
 | 1.6 | [La testabilité comme révélateur de conception](01-fondations/cours/1.6-testabilite.md) | ✅ | [5 exercices](01-fondations/exercices/1.6-exercices.md) | [5/5](01-fondations/corrections/) |
 
+Chaque leçon commence par l'essentiel en deux minutes, puis explique ses
+notions pas à pas. Pour relire du code avec des principes courts :
+**[Guide — DRY, KISS, YAGNI, Déméter et la dette technique](01-fondations/cours/guide-principes-transversaux.md)**,
+quand les suivre, et quand s'arrêter.
+
 ## Niveau 2 — OOP & SOLID
 
 Go n'a ni classes ni héritage. C'est un avantage pour ce niveau : on y apprend
