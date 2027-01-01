@@ -171,6 +171,10 @@ lancé par exemple avec
 | 5.5 | [Lire vite : requêtes, index, et le N+1](05-donnees-backend/cours/5.5-lire-vite.md) | ✅ | [5 exercices](05-donnees-backend/exercices/5.5-exercices.md) | [5/5](05-donnees-backend/corrections/) |
 | 5.6 | [Le cache : ce qu'il coûte, et quand il ment](05-donnees-backend/cours/5.6-le-cache.md) | ✅ | [5 exercices](05-donnees-backend/exercices/5.6-exercices.md) | [5/5](05-donnees-backend/corrections/) |
 
+Chaque leçon commence par l'essentiel en deux minutes, puis explique ses
+notions pas à pas. Si tu n'as jamais conçu de base, commence par le
+**[Guide — Concevoir une base de données à partir de zéro](05-donnees-backend/cours/guide-concevoir-une-base-de-zero.md)**.
+
 ## Niveau 6 — API & frontières
 
 Les données sont protégées dans la base ; les requêtes qui les changent
