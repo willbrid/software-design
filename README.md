@@ -215,6 +215,8 @@ peuvent un jour devenir des services. Chaque architecture y est mesurée
 | 7.5 | [Le monolithe modulaire : des frontières tenues, dans un seul programme](07-ddd-architectures/cours/7.5-le-monolithe-modulaire.md) | ✅ | [5 exercices](07-ddd-architectures/exercices/7.5-exercices.md) | [5/5](07-ddd-architectures/corrections/) |
 | 7.6 | [Extraire un module en service : ce que coûte le réseau, et comment migrer sans sauter](07-ddd-architectures/cours/7.6-extraire-un-service.md) | ✅ | [5 exercices](07-ddd-architectures/exercices/7.6-exercices.md) | [5/5](07-ddd-architectures/corrections/) |
 
+📎 Guide : [Choisir une architecture, et savoir le défendre](07-ddd-architectures/cours/guide-choisir-une-architecture.md) (couches, hexagone, cercles, monolithe modulaire, services, événements, loi de Conway).
+
 Chaque leçon du niveau commence par « L'essentiel », puis explique ses
 notions pas à pas avant les mesures. Pour démarrer un projet :
 **[Guide — Démarrer un nouveau projet, du dossier d'analyse au premier code](07-ddd-architectures/cours/guide-demarrer-un-projet.md)**,
