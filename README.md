@@ -194,6 +194,8 @@ PostgreSQL 17 que le niveau 5 pour l'idempotence.
 | 6.5 | [Versionner une API : rompre sans casser, et savoir quand arrêter](06-api-frontieres/cours/6.5-versionner.md) | ✅ | [5 exercices](06-api-frontieres/exercices/6.5-exercices.md) | [5/5](06-api-frontieres/corrections/) |
 | 6.6 | [L'écran et l'API : écrire à deux, relire pour rien, attendre le réseau](06-api-frontieres/cours/6.6-l-ecran-et-l-api.md) | ✅ | [5 exercices](06-api-frontieres/exercices/6.6-exercices.md) | [5/5](06-api-frontieres/corrections/) |
 
+📎 Guide du niveau : [Concevoir une API, de la question à la description](06-api-frontieres/cours/guide-concevoir-une-api.md) (pagination, travaux longs, OpenAPI, choix REST / gRPC / GraphQL).
+
 ## Niveau 7 — DDD & architectures applicatives
 
 Les règles du domaine sont trouvées (niveau 4), protégées dans la base
