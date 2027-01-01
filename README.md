@@ -264,6 +264,8 @@ la bibliothèque standard seule.
 | 9.5 | [La sécurité dans la conception : à qui est cet objet, qui m'appelle vraiment, et que peut faire mon code s'il est trompé](09-systemes-distribues/cours/9.5-la-securite.md) | ✅ | [5 exercices](09-systemes-distribues/exercices/9.5-exercices.md) | [5/5](09-systemes-distribues/corrections/) |
 | 9.6 | [Le temps et l'accord : des horloges qui mentent, des baux qui expirent, et des jetons qui protègent](09-systemes-distribues/cours/9.6-le-temps-et-l-accord.md) | ✅ | [5 exercices](09-systemes-distribues/exercices/9.6-exercices.md) | [5/5](09-systemes-distribues/corrections/) |
 
+📎 Guides du niveau : [Modéliser les menaces avant d'écrire la route](09-systemes-distribues/cours/guide-modeliser-les-menaces.md) (STRIDE, tests d'attaque, `govulncheck`) et [Livrer sans tout risquer, et éprouver la panne](09-systemes-distribues/cours/guide-livrer-et-eprouver.md) (bleu-vert, canari, drapeaux, chaos, théorème CAP).
+
 ## Niveau 10 — SaaS
 
 L'application ne sert plus une tontine, mais des centaines
