@@ -41,7 +41,11 @@ Les exercices sont gradués :
 
 ## Comment travailler avec ce dépôt
 
-1. Lis la leçon dans `cours/`.
+1. Lis la leçon dans `cours/`, dans cet ordre : « L'essentiel en deux
+   minutes », puis « Les notions de la leçon » (chaque idée, avec un exemple
+   simple), puis les sections numérotées, qui construisent et mesurent.
+   Les `guide-*.md` se lisent après les leçons d'un niveau : ils assemblent
+   les notions sur un cas complet, et n'ont pas d'exercices.
 2. Traite l'exercice de `exercices/` **avant** d'ouvrir la correction.
    Écris tes réponses dans `mes-reponses/` — ce dossier est ignoré par Git,
    il t'appartient et ne sera jamais publié.
@@ -309,6 +313,8 @@ d'expert.
 | 11.4 | [La reprise après sinistre : combien on peut perdre, combien de temps on peut attendre](11-architecture-avancee/cours/11.4-la-reprise-apres-sinistre.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.4-exercices.md) | [5/5](11-architecture-avancee/corrections/) |
 | 11.5 | [Les traitements de masse : parcourir des millions de lignes sans tout bloquer, et reprendre où l'on s'est arrêté](11-architecture-avancee/cours/11.5-les-traitements-de-masse.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.5-exercices.md) | [5/5](11-architecture-avancee/corrections/) |
 | 11.6 | [L'étude de cas : défendre une architecture, et la garder vraie](11-architecture-avancee/cours/11.6-l-etude-de-cas.md) | ✅ | [5 exercices](11-architecture-avancee/exercices/11.6-exercices.md) | [5/5](11-architecture-avancee/corrections/) |
+
+📎 Guide du niveau : [Le dossier d'architecture, et le relier aux onze niveaux](11-architecture-avancee/cours/guide-dossier-d-architecture.md) (un dossier arc42 complet, la revue, la dette, l'ordre de travail d'un projet).
 
 ## Organisation du dépôt
 
