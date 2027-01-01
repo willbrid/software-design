@@ -118,6 +118,10 @@ coûte le jour où la contrainte change. Le nom du pattern arrive à la fin.
 | 3.5 | [Représenter des états et des étapes : machine à états, commande, pipeline](03-design-patterns/cours/3.5-etats-etapes.md) | ✅ | [5 exercices](03-design-patterns/exercices/3.5-exercices.md) | [5/5](03-design-patterns/corrections/) |
 | 3.6 | [Les patterns qui coûtent : singleton, service locator, fabrique abstraite](03-design-patterns/cours/3.6-patterns-qui-coutent.md) | ✅ | [5 exercices](03-design-patterns/exercices/3.6-exercices.md) | [5/5](03-design-patterns/corrections/) |
 
+Chaque leçon commence par l'essentiel en deux minutes, puis explique ses
+notions pas à pas. Pour le catalogue complet de 1994 :
+**[Guide — Les 23 patterns du Gang of Four, traduits en Go](03-design-patterns/cours/guide-catalogue-gof-en-go.md)**.
+
 ## Niveau 4 — Analyser avant de concevoir
 
 Concevoir, c'est répondre à un problème : encore faut-il l'avoir compris.
